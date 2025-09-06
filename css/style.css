@@ -1,0 +1,556 @@
+/* Name: Trisha Ganeshratnam
+Student ID: 
+Date Created: Feb. 17, 2025
+
+Description: 
+This is the JS file containing all the CSS required for my Javascript Game Assignment. This is what give the game its aesthetics! */
+
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #5e4b46;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;  /* removes any scrolling */
+    margin: 0%;
+}
+
+div {
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    margin: 0%;
+}
+
+#container {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+}
+
+#content {
+    background-color: #53795b;
+    height: 100%;
+    width: 95%;
+    border: solid;
+    border-radius: 50px;
+    border-width: 10px;
+    border-color: #2e201d;
+    left: 50%;
+    transform: translateX(-50%);
+    position: relative;
+}
+
+/* HEADER CSS  */
+
+#header {
+    text-align: center;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgba(255, 250, 250, 0.097);
+    padding-top: 3vh;
+    padding-bottom: 3vh;
+    margin: 0%;
+    margin-top: 1.5%;
+    margin-bottom: 1.5%;
+}
+
+#title {
+    position: relative; 
+    width: 100%;
+    color: #2e201d;
+    font-size: 12vw;
+    margin: 0%;
+}
+
+/* INTRO CSS */
+
+
+#introdiceimage {
+    width: 50%;
+    margin: 0 auto;
+    position: relative;
+    top: -5%;
+    margin-top: 5%;
+}
+
+#introButtons {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2vw; 
+    position: relative;
+    margin-bottom: 3%;
+}
+
+
+.introButton {    
+    padding: 5%;
+    width: 80%;
+    margin: 0 auto;
+    display: block;
+    background-color: #ffeadb91;
+    cursor: pointer;
+    font-size: 4vw;
+    font-family: monospace;
+    color: rgb(68, 52, 45);
+
+    border-width: 4px;
+    border-style: solid;
+    border-color: #2e201d;
+}
+
+/* SURVEY PAGE */
+
+#infoCollect {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    display: none;
+}
+
+#instructHeader, #explain {
+    border-radius: 40px 40px 0px 0px;
+    margin-top: 0;
+    text-align: center;
+    font-size: 5vw;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgba(255, 250, 250, 0.307);
+    padding-top: 3vh;
+    padding-bottom: 3vh;
+    color: #2f2320;
+}
+
+input, .dropDown {
+    font-family: monospace;
+    margin: auto;
+    width: 80%;
+    font-size: 4vw;
+    background-color: #ffeadb91;
+    color: rgb(68, 52, 45);
+    border: 3px solid rgb(69, 57, 52);
+    border-radius: 4px;
+    text-align: center;
+    padding: 2% 5%;
+    margin-top: 1vw;
+    cursor: pointer;
+}
+
+#nameInput {
+    cursor: text;
+}
+
+label, .genDesc {
+    font-size: 5vw;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 580;
+    color: #2e201d;
+}
+
+::placeholder {
+    color: rgba(41, 29, 21, 0.6);
+  }
+
+.segment {
+    margin-bottom: 3%;   
+}
+
+#survey {
+    margin: 0;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    border-radius: 0px 0px 40px 40px;
+    background-color: rgba(255, 250, 250, 0.161);
+}
+
+#subreset {
+    display: flex;
+    flex-direction: row;
+    gap: 5%;
+    width: 65%; 
+    margin: auto;
+}
+
+.survNav {
+    position: relative;
+    margin-top: 2%;
+    width: 50%;
+    padding: 2%; 
+}
+
+#diceSegment {
+    display: flex;
+    flex-direction: row;
+}
+
+.internalSegment {
+    display: flex;
+    flex-direction: column;
+}
+
+/* GAME CONTENT */
+
+#gameContent {
+    display: none;
+    flex-direction: column;
+    gap: 2vw;
+}
+
+.indivStat {
+    justify-content: center;
+    flex-direction: column;
+}
+
+#topStats, #bottomStats {
+    display: flex; 
+    flex-direction: row;
+}
+
+#topStats {
+    border-radius: 40px 40px 0px 0px;
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+    background-color: rgba(255, 250, 250, 0.161);
+}
+
+#footPortion {
+    background-color: rgba(255, 250, 250, 0.161);
+    border-radius: 0px 0px 40px 40px;
+    padding-top: 0.5vh;
+    padding-bottom: 0.5vh;
+    display: flex; 
+    flex-direction: column;
+}
+
+
+.names, .points, #winLose {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: #2e201d;
+}
+
+#winLose {
+    color: rgba(255, 255, 255, 0.679);
+    font-size: 2.5vw;
+    text-align: center;
+    position: relative;
+    width: 100%;
+}
+
+.names {
+    font-size: 4vw;
+}
+
+.points {
+    font-size: 3vw;
+}
+
+#playerName, #playerWins, #playerPoints, #playerScore {
+    position: relative;
+    left: 12%;
+}
+
+#opponentName, #opponentWins, #opponentPoints, #opponentScore {
+    text-align: right;
+    position: relative;
+    left: -12%;
+}
+
+#diceImages {
+    display: flex;
+    flex-direction: row;
+}
+
+.gameDice { 
+    width: 12vw;
+    text-align: center;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wins, .score {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 2.5vw;
+    color: #3e322f;
+}
+
+#operations {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    gap: 2%;
+    margin: 0%;
+    margin-bottom: 2%;
+    justify-content: flex-start;
+    width: 90%;
+    left: 6%;
+}
+
+.gameButton {
+    width: 22%;
+    margin: 0%;
+    font-size: 3vw;
+    border-width: 2px;
+    text-align: center;
+}
+
+/* GAME OVER  */
+
+#gameOver {
+    display: none;
+}
+
+#overHeader {
+    background-color: rgba(255, 250, 250, 0.307);
+    border-radius: 40px 40px 0px 0px;
+    padding-top: 1vh;
+    padding-bottom: 1vh;
+}
+
+#gameOverMessage {
+    border-radius: 20px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 5vw;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #2f2320;
+}
+
+#subtitle {
+    position: relative;
+    font-size: 3.5vw;
+    border-radius: 20px;
+    text-align: center;
+    font-family: monospace;
+    font-weight: 590;
+    color: #453633;
+    font-style: italic;
+}
+
+#endgameButtons {
+    border-radius: 0px 0px 40px 40px;
+    background-color: rgba(255, 250, 250, 0.161);
+    display: flex;
+    gap: 2vw;
+    padding-bottom: 3vw;
+    padding-top: 3vw;
+}
+
+.endNav { 
+    position: relative;
+    width: 55%;
+    padding: 3.5%;
+    font-size: 3.6vw;
+}
+
+/* INSTRUCTIONS */
+
+#instructions {
+    display: none;
+}
+
+#info {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    border-radius: 0px 0px 40px 40px;
+    background-color: rgba(255, 250, 250, 0.211);
+    display: flex;
+    gap: 8px;
+    padding-bottom: 3.5vh;
+}
+
+#info {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.infoSegment {
+    position: relative;
+    left: 3%;
+    width: 90%;
+}
+
+.genDesc {
+    font-size: 4vw;
+    font-weight: bold;
+    color: #2e201d;
+}
+
+li, .writtenInstructions {
+    margin-right: 3.5%;
+    font-size: 3.5vw;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #4f3b36;
+    font-weight: 400;
+}
+
+#returnInstructButton {
+    position: relative;
+    font-size: 4vw;
+    width: 50%;
+    padding: 2%; 
+}
+
+@media (min-width: 1100px) {
+
+    #title {
+        font-size: 6vw;
+        top: 3%;
+        position: relative; 
+        width: 100%;
+        margin: 0%;
+    }
+    
+
+    /* INTRO PAGE */
+
+    #introdiceimage {
+        width: 30%;
+        margin-top: 2%;
+    }
+
+
+    .introButton {    
+        padding: 2%;
+        padding-top: 3%;
+        padding-bottom: 3%;
+        font-size: 3vw;
+    }
+
+    .introButton:hover {    
+        background-color: #ffeadbb7;
+    }
+
+    /* SURVEY PAGE */
+
+    #infoCollect {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+    }
+
+    #instructHeader, #explain {
+        font-size: 3.5vw;
+    }
+
+    input, .dropDown {
+        font-size: 2vw;
+        padding: 1.5%;
+        margin-top: 0.5vw;
+    }
+
+    input:hover, .dropDown:hover {    
+        background-color: #ffeadbb7;
+    }
+
+    label {
+        font-size: 3vw;
+    }
+
+    #survey {
+        padding-top: 2%;
+        padding-bottom: 2%;
+    }
+
+    #submit {
+        position: relative;
+        margin-top: 2%;
+        width: 50%;
+    }
+
+    /* GAME PAGE */
+
+    .gameDice { 
+        width: 10vw;
+    }
+    
+    .names {
+        font-size: 2.4vw;
+    }
+
+    .wins {
+        font-size: 1.8vw;
+    
+    }
+
+    .points {
+        font-size: 2vw;
+    }
+
+    #operations {
+        display: flex;
+        flex-direction: row;
+        position: relative;
+        gap: 2%;
+        margin: 0%;
+        margin-bottom: 2%;
+        justify-content: flex-start;
+        width: 90%;
+        left: 6%;
+    }
+    
+    .gameButton {
+        width: 20%;
+        margin: 0%;
+        border-width: 4px;
+        font-size: 2vw;
+    }
+
+    #winLose {
+        color: rgba(255, 255, 255, 0.679);
+        font-size: 2.6vw;
+    }
+
+    .score {
+        font-size: 1.8vw;
+    }
+
+    /* GAME PAGE */
+
+    #gameOverMessage {
+        font-size: 3.8vw;
+    }
+
+    #subtitle {
+        position: relative;
+        font-size: 2.3vw;
+        border-radius: 20px;
+        color: #453633;
+    }
+    
+    .endNav { 
+        position: relative;
+        width: 40%;
+        padding: 1%;
+        font-size: 3vw;
+    }
+
+    .genDesc {
+        font-size: 2.2vw;
+        font-weight: bold;
+        color: #2e201d;
+    }
+
+    li, .writtenInstructions {
+        font-size: 2vw;
+    }
+    
+    #returnInstructButton {
+        font-size: 2vw;
+        padding: 1.5%;
+    }
+
+    #endgameButtons {
+        padding-bottom: 3vw;
+    }
+
+}

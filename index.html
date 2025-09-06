@@ -1,0 +1,189 @@
+<!doctype html>
+<!--
+Name: Trisha Ganeshratnam
+Student ID: 
+Date Created: Feb. 17, 2025
+
+Description: 
+This is the index file containing all the HTML required for my Javascript Game Assignment. The backbone of the website is all found here.
+-->
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"> </script>
+    <title> Blackjack Dice </title>
+</head>
+
+<body>
+    <div id="container">
+        <div id="header"> 
+            <h1 id="title"> BLACKJACK DICE </h1> 
+        </div>
+
+        
+        <div id="content">
+            <div id="intro"> 
+                <div id="introButtons">
+                <img src="media/images/introdice.png" id="introdiceimage"> 
+                    <button class="introButton" id="startButton"> Click to Start! </button> <!--  i used buttons for these two, but later transitioned to using input type button. functionally they are working the same, but the css is a bit different so i just left it this way.   -->
+                    <button class="introButton" id="howToButton"> Instructions </button>
+                </div>
+            </div>
+
+            <div id="instructions"> 
+                <h1 id="instructHeader"> HOW TO PLAY </h1>
+
+                <div id="info">
+                    <div class="infoSegment">
+                        <h1 class="genDesc"> Objective: </h1>
+                        <h2 class="writtenInstructions"> The goal of blackjack is to beat the dealer by getting as close to 21 as possible without going over (busting). </h2>
+                    </div>
+
+                    <div class="infoSegment">
+                        <h1 class="genDesc"> Controls: </h1>
+                        <h2 class="writtenInstructions"> To gain points, hit the "Hit!" button! Make sure not to go over 21! </h2>
+                        <h2 class="writtenInstructions"> When you don't want to keep adding points, hit stand. It will then be the dealer's turn to roll. </h2>
+                    </div>
+
+                    <div class="infoSegment">
+                        <h1 class="genDesc"> Rules </h1>
+                        <ul class="writtenInstructions">
+                            <li>The dealer must stand if they exceed 16 points. </li>
+                        </ul>
+                    </div>
+
+                    <div class="infoSegment">
+                        <h1 class="genDesc"> You win if.. </h1>
+                        <ul class="writtenInstructions">
+                            <li>You get more points than the dealer.</li>
+                            <li>The dealer busts (exceeds 21 points). </li>
+                            <li>You collect a total of 21 points. </li>
+                        </ul>
+                    </div>
+
+                    <div class="infoSegment">
+                        <h1 class="genDesc"> You lose if.. </h1>
+                        <ul class="writtenInstructions">
+                            <li>The dealer has more points than you. </li>
+                            <li>You bust (exceed 21 points). </li>
+                        </ul>
+                    </div>
+
+                    <input id="returnInstructButton" type="button" value="Back">
+                </div>
+            </div>
+
+                        
+            <div id="infoCollect"> 
+                <h1 id="explain"> Before we get started... </h1>
+                <div id="survey">
+                    <div class="segment"> 
+                        <label for="nameInput"> What is your Name? </label>
+                        <input type="text" id="nameInput" placeholder="Enter your Name!">
+                    </div>
+    
+                    <div class="segment"> 
+                        <label for="tableColours"> Pick a Table Colour! </label>
+
+                        <!-- PREDEFINED COLOURS  -->
+                        <select class="dropDown" id="tableColours">
+                            <option value="Default">Traditional</option>
+                            <option value="Red">Red</option>
+                            <option value="Blue">Blue</option>
+                            <option value="Pink">Pink</option>
+                            <option value="Lilac">Lilac</option>
+                            <option value="Taupe">Taupe</option>
+                        </select>
+                    </div>
+
+                    <div class="segment" id="diceSegment"> 
+                        <div class="internalSegment"> 
+                            <label for="diceSelector"> Choose a Dice Colour! </label>
+                            <select class="dropDown" id="diceSelector">
+                                <option value="Default">Classic B&W</option>
+                                <option value="Red">Red</option>
+                                <option value="Green">Green</option>
+                                <option value="Purple">Purple</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="segment" id="roundLength"> 
+                        <div class="internalSegment"> 
+                            <label for="lengthSelector"> First to what wins? </label>
+                            <select class="dropDown" id="lengthSelector">
+                                <option value="1">1</option>
+                                <option value="3">3</option>
+                                <option value="5">5</option>
+                                <option value="7">7</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="segment" id="subreset"> 
+                        <input id="submit" class="survNav" type="button" value="Submit!">
+                        <input id="reset" class="survNav" type="button" value="Reset">
+                        <input id="backSurv" class="survNav" type="button" value="Go Back">
+                    </div>
+                </div>
+            </div>
+
+            <div id="gameContent"> 
+                <div id="topStats">
+                    <div id="player" class="indivStat">
+                        <h1 class="names" id="playerName"> INSERTNAME </h1>
+                        <h2 class="wins" id="playerWins"> Wins: </h1>
+                    </div>
+    
+                    <div id="opponent" class="indivStat">
+                        <h1 class="names" id="opponentName"> DEALER: CPU </h1>
+                        <h2 class="wins" id="opponentWins"> Wins: </h1>
+                    </div>
+                </div>
+
+                <div id="diceImages">
+                    <img id="playerDice" class="gameDice" src="media/images/hddice/1_dot.png">
+                    <img id="opponentDice" class="gameDice" src="media/images/hddice/1_dot.png">
+                </div>
+
+                <div id="footPortion">
+                    <div id="bottomStats">
+                        <div id="player" class="indivStat">
+                            <h1 class="points" id="playerPoints"> POINTS: </h1>
+                            <h2 class="score" id="playerScore"> Score: </h1>
+                        </div>
+                        
+                        <h1 id="winLose"> ROUND MESSAGE </h1>
+        
+                        <div id="opponent" class="indivStat">
+                            <h1 class="points" id="opponentPoints"> POINTS: </h1>
+                            <h2 class="score" id="opponentScore"> Score: </h1>
+                        </div>
+                    </div>
+    
+                    <div id="operations">
+                        <input id="hitButton" class="gameButton" type="button" value="Hit!">
+                        <input id="standButton" class="gameButton" type="button" value="Stand!">
+                    </div>
+                </div>
+            </div>
+        
+            <div id="gameOver">
+                <div id="overHeader"> 
+                    <h1 id="gameOverMessage"> WIN MESSAGE </h1>
+                    <h1 id="subtitle"> WIN SUBTITLE </h1>
+                </div>
+
+                <div id="endgameButtons">
+                    <input id="playAgain" class="endNav" type="button" value="Play Again!">
+                    <input id="home" class="endNav" type="button" value="Return to Menu">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
